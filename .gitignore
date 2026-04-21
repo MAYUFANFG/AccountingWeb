@@ -1,0 +1,27 @@
+# dependencies
+node_modules
+
+# next.js
+.next
+/out
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# env files（保留 .env.local.example）
+.env.local
+.env*.local
+
+# vercel
+.vercel
+
+# logs
+*.log
+
+# os
+.DS_Store
+Thumbs.db
+
+# secrets
+*.pem
